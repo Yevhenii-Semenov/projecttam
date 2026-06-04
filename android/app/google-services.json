@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947430038015",
+    "project_id": "projecttam-e4601",
+    "storage_bucket": "projecttam-e4601.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947430038015:android:bd0038d38f4d06c0786fca",
+        "android_client_info": {
+          "package_name": "com.example.projecttam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4Ut5INOiKXJzs-zgQq7iScReZDPHBmp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
